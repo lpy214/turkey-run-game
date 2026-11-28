@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Run — A Turkey's Great Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2c1a14;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  }
+  #wrap {
+    width: min(100vw, calc(100vh * 16 / 9));
+    max-width: 1280px;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: auto;
+    border-radius: 8px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    touch-action: none;
+  }
+  #foot {
+    color: #c9a35a;
+    font-size: 13px;
+    text-align: center;
+    padding: 8px 0 0;
+  }
+  #foot b { color: #ffe9b8; }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="540"></canvas>
+    <div id="foot"><b>GOBBLE RUN</b> — Space / tap to jump &amp; flap · ↓ to slide &amp; hide · Shift to dash · P to pause · M to mute</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
